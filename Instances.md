@@ -18,3 +18,9 @@ This is a list of public instances of linkpwd:
 
 
 ## Tor
+
+
+
+---------
+
+Submit a [new issue](https://github.com/philipp-r/linkpwd/issues/new) to list yours.
